@@ -1,1 +1,0 @@
-# Selamat Datang Di PetakSMP Wikipedia
