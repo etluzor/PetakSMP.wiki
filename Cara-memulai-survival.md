@@ -106,7 +106,7 @@ Resep pembuatannya bisa kamu lihat di bawah ini.
 
 Setelah mendapatkan pegangan (handles) dan tiang (poles), kamu bisa mulai membuat senjata Spartan.
 Senjata Spartan dibuat dari material yang sama seperti senjata vanilla (kayu, batu, besi, dll.).
-Informasi lengkap mengenai statistik dan kemampuan senjata Spartan bisa ditemukan di sini.
+Informasi lengkap mengenai statistik dan kemampuan senjata Spartan bisa ditemukan link di [sini](https://github.com/etluzor/PetakSMP/wiki/Spartan-Weapons).
 
 # Mendapatkan Baubles
 Jika kamu telah menjelajahi dunia dan melawan banyak mob, mungkin kamu akan menemukan bahan langka bernama Spectral Silt.
